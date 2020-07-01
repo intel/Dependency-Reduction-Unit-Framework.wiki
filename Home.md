@@ -7,7 +7,7 @@ To do your first steps it is recommended to read the “[getting started](https:
 clone: `git clone --recurse-submodules https://github.com/intel/Dependency-Reduction-Unit-Framework.git`
 
 ## OS support
-This application has been developed on a Ubuntu 18.4 LTS systems. It also has been tested on a Windows-10 System but does not support all feature (rescue result buffer if gdbMann gets interrupted by CTRL+C) 
+This application has been developed on a Ubuntu 18.4 LTS systems. It also has been tested on a Windows-10 System but does not support all feature (rescue result buffer if gdbMan gets interrupted by CTRL+C) 
 
 
 ## Goals
@@ -17,7 +17,7 @@ This system allows reduction these dependencies by use the debugger.
 
 ## Director structure
  * [deUnit](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit)              :   Framework (running on the target) that communicate with the GDBManipulator 
- * [GDB Manipulator(gdbMann)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)    :   Application running on the host machine to reduce the Dependency’s and evaluate the test results
+ * [GDB Manipulator(gdbMan)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)    :   Application running on the host machine to reduce the Dependency’s and evaluate the test results
  * awk               :   some scripts to make [test creation](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/Test-Syntax-and-Test-creation) easier 
  * examples          :   some examples test project for STM32 or host systems 
 
@@ -46,15 +46,15 @@ The function ‘invokeAllTest()’ calls each group and each group calls its tes
 
 For gTest like syntax see [test creation](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/Test-Syntax-and-Test-creation) 
 
-The function ‘invokeAllTest()’ blocks until the “[GDB Manipulator(gdbMann)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)” application connects with the target and the setup of the test configuration is complete.
+The function ‘invokeAllTest()’ blocks until the “[GDB Manipulator(gdbMan)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)” application connects with the target and the setup of the test configuration is complete.
 
-After the execution of all tests is done the target continues with the code after the ‘invokeAllTest()’ function in "runMode" or termintaes in "testMode". see :"[gdbMann arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--runmode)"  
+After the execution of all tests is done the target continues with the code after the ‘invokeAllTest()’ function in "runMode" or termintaes in "testMode". see :"[gdbMan arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--runmode)"  
 
 ### [Test-Case Generation]((https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/Test-Syntax-and-Test-creation))
 An AWK-Parser allows to create gtest-like testcases and also generates the CallGroup and ‘invokeAllTest()’ functions. 
 For further information see the readme in the awk-folder or the [wiki]((https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/Test-Syntax-and-Test-creation)). 
-### gdbMann
-The "GDB-Manipulaton"-application ([gdbMann]((https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator))) connects with configures the target depending to the [runMode](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--runmode) and [testLevel](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--testlevel). Then its executes all tests and evaluates the test-result. 
+### gdbMan
+The "GDB-Manipulaton"-application ([gdbMan]((https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator))) connects with configures the target depending to the [runMode](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--runmode) and [testLevel](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments#--testlevel). Then its executes all tests and evaluates the test-result. 
 
 The applications requires at least two [command arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments): 
 
@@ -140,7 +140,7 @@ This document descripts how to do the first steps with [deUnit](https://github.c
     using the examples
     use in your own projects
 
-The [deUnit](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit)-Framework also allows to use a "Selftest-Mode" mode without the use of the [GDB Manipulator(gdbMann)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator).
+The [deUnit](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit)-Framework also allows to use a "Selftest-Mode" mode without the use of the [GDB Manipulator(gdbMan)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator).
 Using the provided examples
 ## Requirements
 
@@ -149,7 +149,7 @@ In order to use this system it is necessary to flash and debug the target by the
 ## Using an Example
 
     build the whole target project
-    build gdbMann 
+    build gdbMan
 
 Now you need the commands to:
 
@@ -164,7 +164,7 @@ for example you can use:
 
 If the Target is not jet flashed you need additional to add ‘-f’ to flash the target with the elf-file For Further information’s see the Wiki entry: “Program Arguments”
 
-Run the Application ‘[gdbMann](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)’ with those [arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments). e.g.
+Run the Application ‘[gdbMan](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)’ with those [arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments). e.g.
 
     ./gdbMann -elf <elfFile> -s "/opt/Atollic_TrueSTUDIO_for_STM32_x86_64_9.0.0/Servers/ST-LINK_gdbserver/ST-LINK_gdbserver -d" -c /opt/Atollic_TrueSTUDIO_for_STM32_x86_64_9.0.0/ARMTools/bin/arm-atollic-eabi-gdb
 
