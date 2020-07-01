@@ -13,6 +13,6 @@
 ### [GDB Manipulator(gdbMann)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)
 * [Program arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments)
 * [Exit Codes](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDB-ManipulatorExitCodes)
-#### Further Development of gdbMann
+#### Further Development of gdbMan
 * [Execution-Modes](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Execution-Modes-(runMode))
 * [Communication Chain](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Communication-Chain)
