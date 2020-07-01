@@ -7,8 +7,8 @@
 * [Self Test Mode](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/Self-Test-Mode)
 
 ### [deUnit](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit)
-* [CallBack Functions](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/eUnit_CallBack-function)
-* [deUnit Configuration](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/eUnit_Configuration)
+* [CallBack Functions](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit_CallBack-function)
+* [deUnit Configuration](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/deUnit_Configuration)
 
 ### [GDB Manipulator(gdbMann)](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/GDBManipulator)
 * [Program arguments](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Program-arguments)
