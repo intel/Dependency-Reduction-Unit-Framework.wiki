@@ -8,5 +8,6 @@ This error results by not initialized submodules.
 
 To update those sub modules call:
 
-   git submodule init
-   git submodules update
+    git submodule init
+    git submodule update
+
