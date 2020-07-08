@@ -16,3 +16,5 @@
 #### Further Development of gdbMan
 * [Execution-Modes](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Execution-Modes-(runMode))
 * [Communication Chain](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/gdbMann_Communication-Chain)
+
+### [FAQ](https://github.com/intel/Dependency-Reduction-Unit-Framework/wiki/FAQ)
