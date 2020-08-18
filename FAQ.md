@@ -29,3 +29,12 @@ some elements habe been optimization out
 #### Solution
  Set the optimization to -Og
 
+
+## Mock/Stub nof found
+#### Reason
+Funktion has been optimization out
+### Appearance
+    decodeSyncMessage        : got gdb Error message : ^error,msg="-break-insert: Garbage following <location>"
+                                 from :  ../../src/comChain/decoder/GdbDecoder.cpp:133
+#### Solution
+Mark origin and Stub/Mock function with "volatile"
