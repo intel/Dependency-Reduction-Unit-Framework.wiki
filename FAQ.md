@@ -37,4 +37,5 @@ Funktion has been optimization out
     decodeSyncMessage        : got gdb Error message : ^error,msg="-break-insert: Garbage following <location>"
                                  from :  ../../src/comChain/decoder/GdbDecoder.cpp:133
 #### Solution
-Mark origin and Stub/Mock function with "volatile"
+ * Mark origin and Stub/Mock function with "volatile"
+ * Disable dead code removal
